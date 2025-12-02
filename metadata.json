@@ -1,0 +1,5 @@
+{
+  "name": "NeuroBlock OS",
+  "description": "A next-generation document editor where every block is a file and the UI is an operating system of AI-generated widgets.",
+  "requestFramePermissions": []
+}
